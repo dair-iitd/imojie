@@ -14,3 +14,36 @@ data
 models
 md5sums.txt
 *.tar.gz
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+
+# Claude settings
+.claude/
+
+# Virtual environments
+.venv/
+.env/
+venv/
+env/
+ENV/
+
+# IDE files
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
